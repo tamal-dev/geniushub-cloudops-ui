@@ -1,0 +1,41 @@
+.footer {
+  background: linear-gradient(180deg, var(--footer-start), var(--footer-end));
+  color: #e6eef8;
+  padding: 60px 20px 40px;
+  position: relative;
+  z-index: 10;
+  margin-top: 40px;
+}
+
+.footer-left {
+  margin-bottom: 18px;
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.footer-links {
+  display: flex;
+  gap: 64px;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.footer-links div h4 {
+  color: #fff;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.footer-links div a {
+  display: block;
+  color: rgba(255,255,255,0.92);
+  text-decoration: none;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+.footer-links div a:hover {
+  opacity: 0.95;
+}

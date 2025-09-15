@@ -1,0 +1,16 @@
+<section class="hero container">
+  <h2 class="headline">How can I Help!</h2>
+  <p class="subhead">Build, deploy, and iterate at lightning speed.</p>
+
+  <div class="prompt-wrap">
+    <div class="prompt-box">
+      <input type="text" [(ngModel)]="prompt" placeholder="Type your idea and we'll build it together.">
+      <button (click)="sendPrompt()" aria-label="Send">→</button>
+    </div>
+    <div class="import-links">
+      <span>or import from</span>
+      <button class="figma">Figma</button>
+      <button class="github">GitHub</button>
+    </div>
+  </div>
+</section>

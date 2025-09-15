@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap');
+
+:root {
+  --bg: #f6f8fb;
+  --muted: #6b7280;
+  --primary: #4f9cff;
+  --footer-start: #1b4f82;
+  --footer-end: #0b2b45;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--bg);
+  color: #0b1220;
+  font-family: 'Poppins', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+app-root, body, html {
+  min-height: 100%;
+}
+
+.top-banner {
+  max-width: 1200px;
+  margin: calc(64px + 40px) auto 28px;
+  background: linear-gradient(90deg, rgba(79,156,255,0.18), rgba(200,220,255,0.18));
+  border-radius: 14px;
+  padding: 26px 36px;
+  box-shadow: 0 8px 20px rgba(15,30,60,0.08);
+  text-align: center;
+}
+
+.top-banner span {
+  font-weight: 800;
+  font-size: 36px;
+  letter-spacing: 0.6px;
+  color: #0b1724;
+}
+
+.page-bottom-gradient {
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  height: 260px;
+  background: radial-gradient(circle at 50% 0%, rgba(79,156,255,0.25), transparent 40%),
+              linear-gradient(180deg, rgba(79,156,255,0.06), rgba(11,27,47,0.9));
+  z-index: -1;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 18px;
+}
